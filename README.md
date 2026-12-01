@@ -51,6 +51,8 @@
 **How to reach me:**
 <p><a href="mailto:milarut.dev@gmail.com"><img src="https://img.shields.io/badge/gmail-red?logo=gmail&logoColor=white&style=for-the-badge" alt="Gmail"/></a>&nbsp;<a href="https://t.me/degusyanz"><img src="https://img.shields.io/badge/telegram-lightblue?logo=telegram&logoColor=white&style=for-the-badge" alt="Telegram"/></a>&nbsp;<a href="https://discord.com/users/932258504213938207"><img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white&style=for-the-badge" alt="Discord"/></a></p>
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=247DA4&width=450&lines=Let's+connect!;Let's+build+something+great+together!)](https://git.io/typing-svg)
+
 ---
 
 [![codewars](https://www.codewars.com/users/milarut/badges/micro)](https://www.codewars.com/users/milarut) 
