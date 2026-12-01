@@ -53,4 +53,4 @@
 
 ---
 
-[![codewars](https://www.codewars.com/users/rsschool_e9577d47d584c541/badges/micro)](https://www.codewars.com/users/rsschool_e9577d47d584c541) 
+[![codewars](https://www.codewars.com/users/milarut/badges/micro)](https://www.codewars.com/users/milarut) 
